@@ -6,17 +6,17 @@ Learning Linux fundamentals through OverTheWire Bandit.
 
 | Level | Status | Writeup |
 |---|---|---|
-| 0 → 1 | Not started | [Level 0](level-0.md) |
-| 1 → 2 | Not started | [Level 1](level-1.md) |
-| 2 → 3 | Not started | [Level 2](level-2.md) |
-| 3 → 4 | Not started | [Level 3](level-3.md) |
-| 4 → 5 | Not started | [Level 4](level-4.md) |
-| 5 → 6 | Not started | [Level 5](level-5.md) |
-| 6 → 7 | Not started | [Level 6](level-6.md) |
-| 7 → 8 | Not started | [Level 7](level-7.md) |
-| 8 → 9 | Not started | [Level 8](level-8.md) |
-| 9 → 10 | Not started | [Level 9](level-9.md) |
-| 10 → 11 | Not started | [Level 10](level-10.md) |
+| 0 → 1 | Done | [Level 0](bandit/level-0.md) |
+| 1 → 2 | Done | [Level 1](bandit/level-1.md) |
+| 2 → 3 | Done | [Level 2](bandit/level-2.md) |
+| 3 → 4 | Done | [Level 3](bandit/level-3.md) |
+| 4 → 5 | Done | [Level 4](bandit/level-4.md) |
+| 5 → 6 | Done | [Level 5](bandit/level-5.md) |
+| 6 → 7 | Done | [Level 6](bandit/level-6.md) |
+| 7 → 8 | Done | [Level 7](bandit/level-7.md) |
+| 8 → 9 | Not started | [Level 8](bandit/level-8.md) |
+| 9 → 10 | Not started | [Level 9](bandit/level-9.md) |
+| 10 → 11 | Not started | [Level 10](bandit/level-10.md) |
 
 ## Writeup format
 
