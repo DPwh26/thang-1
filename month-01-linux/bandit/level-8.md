@@ -2,13 +2,13 @@
 
 ## Lệnh đã dùng
 ```bash
-grep -w millionth data.txt
+bandit8@bandit:~$ sort data.txt | uniq -u
+EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
 ```
 
 ## Giải thích
-- File `data.txt` có rất nhiều dòng nên dùng `grep` để lọc nhanh dòng chứa từ `millionth`.
-- Dùng thêm cờ `-w` để chỉ chọn dòng chứa chính xác nguyên từ `millionth`, tránh khớp nhầm khi `millionth` nằm bên trong một từ khác.
+- File data.txt có nhiều dòng trùng nhau, dùng sort để xếp các dòng trùng nhau gần nhau sau đó dùng uniq -u để hiển thị những dòng uniques
 
 ## Lệnh / tùy chọn mới học
-- `grep <từ-khóa> <file>`: tìm và in ra các dòng chứa từ khóa trong file.
-- `-w`: chỉ khớp chính xác theo nguyên từ (word match).
+- uniq lọc theo dòng trùng ( 2 dòng kề nhau có nội dung giống nhau) nên chỉ uniq -u thì vẫn sót các dòng giống nhau nhưng vị trí nằm cách nhau
+- sort xếp các dòng giống nhau kề nhau
