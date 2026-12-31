@@ -17,6 +17,11 @@ Learning Linux fundamentals through OverTheWire Bandit.
 | 8 → 9 | Done | [Level 8](bandit/level-8.md) |
 | 9 → 10 | Done | [Level 9](bandit/level-9.md) |
 | 10 → 11 | Done | [Level 10](bandit/level-10.md) |
+| 11 → 12 | Not started | [Level 11](bandit/level-11.md) |
+| 12 → 13 | Not started | [Level 12](bandit/level-12.md) |
+| 13 → 14 | Not started | [Level 13](bandit/level-13.md) |
+| 14 → 15 | Not started | [Level 14](bandit/level-14.md) |
+| 15 → 16 | Not started | [Level 15](bandit/level-15.md) |
 
 ## Writeup format
 
